@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Tic Tac Toe</h1>
+
+    <div class="controls">
+      <label>
+        <input type="radio" name="mode" value="pvp" checked>
+        Two players
+      </label>
+      <label>
+        
+        <input type="radio" name="mode" value="ai">
+        Play vs AI
+      </label>
+      <button id="restart">Restart</button>
+    </div>
+
+    <div id="status" class="status">X's turn</div>
+
+    <div id="board" class="board" role="grid" aria-label="Tic Tac Toe board">
+      <!-- 9 cells injected by JS -->
+    </div>
+
+    <div class="footer">Choose mode, then play. AI plays O (optimal).</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
